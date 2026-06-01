@@ -1,6 +1,5 @@
 {
   "dependencies": {
-    "com.gamelovers.mcp-unity": "https://github.com/CoderGamester/mcp-unity.git#4c24251eb7c069faca44447a732c46fd88148b31",
     "com.meta.xr.sdk.all": "201.0.0",
     "com.unity.multiplayer.center": "1.0.0",
     "com.unity.xr.oculus": "4.5.4",
