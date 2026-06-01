@@ -1,0 +1,67 @@
+# =============================================================
+#  .gitignore para proyecto Unity (Meta Quest 3 / Android)
+# =============================================================
+
+# Carpetas generadas por Unity (no deben subirse)
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+
+# Recordatorio: solo se ignoran los .meta cuyo asset también se ignora
+!/[Aa]ssets/**/*.meta
+
+# Builds de Android y paquetes
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# Archivos de IDE / proyecto autogenerados
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Informe de fallos de Unity
+sysinfo.txt
+
+# Crashlytics
+crashlytics-build.properties
+
+# Addressables empaquetados
+/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+
+# StreamingAssets temporales de Android
+/[Aa]ssets/[Ss]treamingAssets/aa.meta
+/[Aa]ssets/[Ss]treamingAssets/aa/*
+
+# Ensamblado temporal de Unity
+TempAssembly.dll
+
+# Caché temporal de compilación de Android (NDK/CMake)
+.utmp/
+
+# Configuración local de Claude Code (no forma parte del proyecto)
+.claude/
